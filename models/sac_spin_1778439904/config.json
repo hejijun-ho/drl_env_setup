@@ -1,0 +1,11 @@
+{
+  "algo": "sac",
+  "timesteps": 500000,
+  "reward": "spin",
+  "n_envs": 4,
+  "tag": "",
+  "eval_freq": 10000,
+  "log_freq": 5000,
+  "resume": "",
+  "run_name": "sac_spin_1778439904"
+}
